@@ -90,7 +90,6 @@ NLP (POS tagging, parsing, chunking), classic ML (regression/clustering/PCA), al
 <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,tensorflow,flask,cs,dotnet,cpp,java,mysql,git,docker,vscode&theme=dark" />
 
 </div>
-
 ---
 
 <div align="center">
